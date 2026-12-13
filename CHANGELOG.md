@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.7
+### Behoben
+- Warnung im Meldungsfenster „LibraryID for LG WebOS Module is not all upper case“: Bibliotheks-ID in library.json auf Großbuchstaben korrigiert (gleiche ID, Instanzen bleiben erhalten).
+
 ## 1.7.6
 ### Behoben
 - Fernbedienung: Bei vielen Favoriten wurden die Schnellwahl-Knöpfe am rechten Rand abgeschnitten (die Zeile ließ sich nur auf dem Handy wischen). Die Knöpfe brechen jetzt in eine weitere Zeile um; das Steuerkreuz wird dafür etwas kleiner. Lange Namen lassen sich mit „Eigener Name“ kürzen.

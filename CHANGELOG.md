@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.6
+### Behoben
+- Fernbedienung: Bei vielen Favoriten wurden die Schnellwahl-Knöpfe am rechten Rand abgeschnitten (die Zeile ließ sich nur auf dem Handy wischen). Die Knöpfe brechen jetzt in eine weitere Zeile um; das Steuerkreuz wird dafür etwas kleiner. Lange Namen lassen sich mit „Eigener Name“ kürzen.
+- Darstellung „Vollflächig“ in niedrigen Kacheln (fast quadratisch): Steuerkreuz und untere Knöpfe wurden abgeschnitten. Die Fernbedienung wird jetzt so verkleinert, dass alles in die Kachel passt.
+
 ## 1.7.5
 ### Neu
 - Tabellen „Apps“ und „Eingänge“: Spalte **„Eigener Name“**, z. B. „ARD“ statt „ARD Mediathek“. Wird in den Variablen „Eingang“/„App starten“, „Aktuelle App“, in der Fernbedienung und bei den Schnellwahl-Knöpfen verwendet; leer = Name vom TV. Bleibt beim erneuten Einlesen erhalten.

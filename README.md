@@ -124,7 +124,7 @@ Alle Variablen werden per Häkchen im Formular angelegt bzw. entfernt.
 
 Die Fernbedienung enthält: Power, Eingangsauswahl (inkl. Live TV), Home, Einstellungen, Steuerkreuz mit OK, Zurück/Info/Exit, Lautstärke- und Senderwippe, Stumm, Wiedergabe, Farbtasten sowie Apps als Schnellwahl.
 
-**Schnellwahl-Knöpfe (Apps):** In der Tabelle „Apps“ die Spalte **„Favorit“** anhaken – dann erscheinen nur diese Apps als Knöpfe. Ohne Favoriten werden alle Apps mit „In Auswahl“ angezeigt. Ist ein Name zu lang, in der Spalte **„Eigener Name“** einen kürzeren eintragen.
+**Schnellwahl-Knöpfe (Apps):** In der Tabelle „Apps“ die Spalte **„Favorit“** anhaken – dann erscheinen nur diese Apps als Knöpfe. Ohne Favoriten werden alle Apps mit „In Auswahl“ angezeigt. Ist ein Name zu lang, in der Spalte **„Eigener Name“** einen kürzeren eintragen. Passen nicht alle Knöpfe in eine Zeile, werden sie in mehreren Zeilen angezeigt (das Steuerkreuz wird dann etwas kleiner).
 
 In der Kachel-Visualisierung bleibt oben ein schmaler Streifen frei, damit Kachelname und Vergrößern-Symbol nichts verdecken.
 
